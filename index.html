@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ghassen Cheikh · Finance portfolio</title>
+<style>
+:root{--ink:#1f2933;--navy:#0b2545;--mid:#13315c;--muted:#52606d;--line:#d9e2ec;--bg:#f7f9fb;--accent:#c2410c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:40px 22px 60px}
+header h1{font-size:2rem;margin:0;color:var(--navy);letter-spacing:.02em}
+header .tag{color:var(--mid);font-weight:600;margin:4px 0 10px}
+header p{margin:6px 0;color:var(--muted);max-width:680px}
+.links a{display:inline-block;margin:10px 10px 0 0;padding:7px 14px;border:1px solid var(--mid);border-radius:6px;color:var(--mid);text-decoration:none;font-weight:600;font-size:.9rem}
+.links a.primary{background:var(--mid);color:#fff}
+h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:38px 0 12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:0 0 16px}
+.card h3{margin:0;color:var(--navy);font-size:1.15rem}
+.meta{color:var(--muted);font-size:.85rem;margin:2px 0 12px}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 12px}
+.kpi{border:1px solid var(--line);border-radius:8px;padding:6px 12px;min-width:130px}
+.kpi b{display:block;font-size:1.15rem;color:var(--navy)}.kpi b.alt{color:var(--accent)}
+.kpi span{font-size:.78rem;color:var(--muted)}
+dl{display:grid;grid-template-columns:110px 1fr;gap:4px 12px;margin:0}
+dt{font-weight:600;color:var(--mid);font-size:.88rem}dd{margin:0;font-size:.93rem}
+.files{margin-top:12px;font-size:.88rem}.files a{color:var(--mid);font-weight:600}
+.small{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.small{grid-template-columns:1fr}dl{grid-template-columns:1fr}}
+footer{margin-top:40px;color:var(--muted);font-size:.82rem}
+</style></head><body><div class="wrap">
+<header>
+<h1>Ghassen Cheikh</h1>
+<div class="tag">Finance &amp; Business Analytics · Corporate finance · Valuation · Financial modelling</div>
+<p>Final-year BSBA student at Tunis Business School (Finance major, Business Analytics minor), graduating June 2027. I am looking for a 4- to 6-month end-of-studies internship (PFE) in Tunisia from February 2027.</p>
+<p>For each project: the question, the method and the result. I am happy to walk through any of them in detail.</p>
+<div class="links"><a class="primary" href="files/Ghassen_Cheikh_CV_PFE_Finance.pdf">CV (PDF, French)</a><a href="mailto:ghassen.cheikh11@gmail.com">ghassen.cheikh11@gmail.com</a></div>
+</header>
+
+<h2>Flagship project</h2>
+<div class="card">
+<h3>Délice Holding (BVMT: DH): is the share price justified?</h3>
+<div class="meta">Personal project · Autumn 2026 · Excel</div>
+<div class="kpis">
+<div class="kpi"><b>9.84 TND</b><span>DCF value per share</span></div>
+<div class="kpi"><b class="alt">19.45 TND</b><span>Share price, 13 Nov 2026</span></div>
+<div class="kpi"><b>12.5%</b><span>WACC used</span></div>
+<div class="kpi"><b class="alt">8.5%</b><span>WACC the price implies</span></div>
+</div>
+<dl>
+<dt>Question</dt><dd>What is Tunisia's leading dairy group worth, and what does its market price assume?</dd>
+<dt>Data</dt><dd>Consolidated statements 2020–2025 and 9M 2026 indicators (BVMT, CMF), Damodaran betas, Tunisian Treasury (BTA) yields, listed peers.</dd>
+<dt>Method</dt><dd>Three-statement forecast 2026E–2030E, unlevered FCF DCF (mid-year), Gordon terminal value cross-checked with an exit multiple, trading comps, Land'Or precedent, dividend discount model, Bear / Base / Bull scenarios, sensitivity tables and a reverse DCF.</dd>
+<dt>Result</dt><dd>9.84 TND per share, about 49% below the price. The price only works with a WACC of 8.5% (almost no premium over Treasury bonds), 9.4% growth forever, or an 18.7% EBITDA margin every year against 12.1–12.9% historically.</dd>
+<dt>Next</dt><dd>Update with the 2026 consolidated accounts, and test a local-investor cost of equity against the international one.</dd>
+</dl>
+<div class="files">One-page summary: <a href="files/Ghassen_Cheikh_Evaluation_Delice_Holding.pdf">PDF (French)</a> · Excel model available on request</div>
+</div>
+
+<h2>Other projects</h2>
+<div class="card">
+<h3>Is the VIX a good forecaster of volatility?</h3>
+<div class="meta">Tunis Business School, Time Series Analysis · Autumn 2026 · Python</div>
+<dl>
+<dt>Question</dt><dd>Does the VIX predict next month's S&amp;P 500 volatility better than a Box-Jenkins model, and is it a good risk limit?</dd>
+<dt>Data</dt><dd>VIX (FRED) and daily S&amp;P 500 closes, January 1990 – October 2026 (442 months).</dd>
+<dt>Method</dt><dd>Log transform, stationarity tests (ADF, KPSS), ACF/PACF identification, a restricted AR(1,2,5) model, a 202-month real-time forecast race, Diebold-Mariano and Mincer-Zarnowitz tests, VaR backtests (Kupiec, Christoffersen).</dd>
+<dt>Result</dt><dd>The VIX is the best forecaster once its average premium is removed, but used as is it overstates risk: as a 95% VaR limit it had 4 breaches where about 10 were expected. The AR(1,2,5) model hit the expected count with less capital. Same conclusion on the Nasdaq-100 and VXN.</dd>
+<dt>Next</dt><dd>Allow for fat tails in the VaR, and test on a longer holdout.</dd>
+</dl>
+</div>
+
+<div class="small">
+<div class="card">
+<h3>Real-money equity portfolio, Tunis Stock Exchange</h3>
+<div class="meta">TBS, Financial Markets · Autumn 2025 · team of 3</div>
+<dl>
+<dt>Method</dt><dd>Weighted scoring of 20 listed stocks, 10 kept after fundamental and technical analysis, Markowitz and CAPM weights, rebalancing through partial exits.</dd>
+<dt>Result</dt><dd>Beta cut from 1.1 to 0.95; +1.01% time-weighted return vs +0.12% for TUNINDEX.</dd>
+</dl>
+</div>
+<div class="card">
+<h3>Eco Swap: business plan and financial model</h3>
+<div class="meta">Personal entrepreneurial project · Oct–Nov 2026 · research stage</div>
+<dl>
+<dt>Method</dt><dd>PESTEL, SWOT, competition and TAM/SAM/SOM for a Tunisian item-swap platform; 3-year model with revenue by stream and low / base / high scenarios.</dd>
+<dt>Result</dt><dd>Base-case funding need of 32,000 TND for a planned 80,000 TND raise; paused to focus on my studies.</dd>
+</dl>
+</div>
+<div class="card">
+<h3>Predicting the NBA champion</h3>
+<div class="meta">TBS, Data Mining · 2026 · team of 2 · R</div>
+<dl>
+<dt>Method</dt><dd>Random Forest on 775 team-seasons, ROSE oversampling for a 1-in-30 class imbalance.</dd>
+<dt>Result</dt><dd>87% balanced accuracy and 100% recall on the held-out 2024–2025 seasons.</dd>
+</dl>
+</div>
+<div class="card">
+<h3>Certification</h3>
+<div class="meta">Forage · November 2026</div>
+<p style="margin:0">Goldman Sachs Investment Banking Job Simulation.</p>
+</div>
+</div>
+<footer>Personal portfolio. Valuations are study work, not investment advice. Last updated November 2026.</footer>
+</div></body></html>
